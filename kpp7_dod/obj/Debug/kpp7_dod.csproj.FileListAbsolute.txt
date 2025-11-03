@@ -1,0 +1,11 @@
+D:\kpp\kpp7_dod\bin\Debug\kpp7_dod.exe.config
+D:\kpp\kpp7_dod\bin\Debug\kpp7_dod.exe
+D:\kpp\kpp7_dod\bin\Debug\kpp7_dod.pdb
+D:\kpp\kpp7_dod\obj\Debug\kpp7_dod.csproj.AssemblyReference.cache
+D:\kpp\kpp7_dod\obj\Debug\kpp7_dod.Form1.resources
+D:\kpp\kpp7_dod\obj\Debug\kpp7_dod.Properties.Resources.resources
+D:\kpp\kpp7_dod\obj\Debug\kpp7_dod.csproj.GenerateResource.cache
+D:\kpp\kpp7_dod\obj\Debug\kpp7_dod.csproj.CoreCompileInputs.cache
+D:\kpp\kpp7_dod\obj\Debug\kpp7_dod.exe
+D:\kpp\kpp7_dod\obj\Debug\kpp7_dod.pdb
+D:\kpp\kpp7_dod\obj\Debug\kpp7_dod.exe.config
